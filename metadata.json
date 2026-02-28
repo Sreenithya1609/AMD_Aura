@@ -1,0 +1,5 @@
+{
+  "name": "Aura-Coder Agentic Orchestrator",
+  "description": "High-performance logic-to-code engine optimized for AMD Ryzen™ AI hardware. Extracts mathematical logic from research papers and converts it into verified Python code.",
+  "requestFramePermissions": []
+}
